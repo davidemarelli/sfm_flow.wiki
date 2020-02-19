@@ -106,7 +106,7 @@ Start the rendering process, generates both images and CSV files. Sets EXIF meta
   <dd>Overwrite existing files when enabled.</dd>
 </dl>
 
-> NOTE: Find further details on the generated data format in [Data generation details](Data-generation-details).
+> NOTE: Find further details on the generated data format in [Data generation details](Data-generation-output).
 
 ### *Export ground truth geometry*
 

@@ -41,7 +41,7 @@ Next, animate the camera to acquire images from a different points of view. Here
 
 Once the setup is satisfying, render the images. The provided render operator will set the EXIF metadata for each image.
 
-Next, run a 3D reconstruction using [project page](https://colmap.github.io/). See [Reconstruction Pipelines](Reconstruction-pipelines) for pipeline setup and configuration.
+Next, run a 3D reconstruction using COLMAP ([project page](https://colmap.github.io/)). See [Reconstruction Pipelines](Reconstruction-pipelines) for pipeline setup and configuration.
 
 Import the N-View Match file (NVM) file; manually scale and align the reconstructed model to the objects in the 3D scene.
 

@@ -24,6 +24,8 @@ Follow the [installation instructions](https://colmap.github.io/install.html). T
 3. *mapper* &nbsp; run a sparse SfM 3D reconstruction.
 4. *model converter* &nbsp; export the 3D reconstruction as an [N-View Match](http://ccwu.me/vsfm/doc.html#nvm) (NVM) 3D reconstruction file.
 
+Reconstruction result in `<reconstruction workspace>/COLMAP/reconstruction.nvm`
+
 > NOTE: Default parameters are used for all the steps.
 
 ### OpenMVG
@@ -49,6 +51,8 @@ Follow the [build instructions](https://github.com/openMVG/openMVG/blob/master/B
 5. *compute data color* &nbsp; compute the color information for each reconstructed 3D point and save it as a PLY file.
 6. *convert to PMVS* &nbsp; convert the 3D reconstruction to [Bundle file](https://www.cs.cornell.edu/~snavely/bundler/bundler-v0.4-manual.html#S6).
 
+Reconstruction result in `<reconstruction workspace>/OpenMVG/output/PMVS/bundle.rd.out`
+
 > NOTE: Default parameters are used for all the steps except where specified. For further details on the steps, refer to [OpenMVG's manual](https://openmvg.readthedocs.io/en/latest/software/SfM/SfM/).
 
 ### Theia
@@ -73,6 +77,8 @@ Follow the [build instructions](http://theia-sfm.org/building.html) making sure 
 4. *write colored ply file* &nbsp; export colored point cloud as PLY file.
 5. *convert to PMVS* &nbsp; convert the reconstruction to [N-View Match](http://ccwu.me/vsfm/doc.html#nvm) (NVM) 3D reconstruction file.
 
+Reconstruction result in `<reconstruction workspace>/Theia/reconstruction-0.nvm`
+
 > NOTE: All the steps are executed using parameters specified in the flags file template. For further details on the *build reconstruction* step refer to [Theia's documentation](http://theia-sfm.org/applications.html#build-reconstruction).
 
 ### VisualSFM
@@ -92,6 +98,8 @@ Follow the [install instructions](http://ccwu.me/vsfm/install.html). Then config
 **Execution sequence:**
 
 1. *run reconstruction* &nbsp; perform SfM incremental reconstruction using the default configuration. Export the result as [N-View Match](http://ccwu.me/vsfm/doc.html#nvm) (NVM) 3D reconstruction file.
+
+Reconstruction result in `<reconstruction workspace>/VisualSFM/reconstruction.nvm`
 
 ### Custom pipelines
 

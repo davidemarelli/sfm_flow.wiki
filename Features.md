@@ -220,6 +220,8 @@ The preferences of the add-on are accessible from the [preferences window](https
 
 ExifTool is required to set EXIF metadata on the rendered images, get version 10 or above from the [project website](https://exiftool.org/).
 
+> NOTE: On Windows extract the executable _exiftool(-k).exe_ and rename it to _exiftool.exe_ before configuring the path
+
 <dl>
   <dt>Executable</dt>
   <dd>The path to ExifTool's executable or the command to run it.</dd>

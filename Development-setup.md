@@ -2,7 +2,7 @@ The following guide shows how to set up a development environment for [Visual St
 
 ## Requirements
 
-- [Blender 2.80.75+](https://www.blender.org/download/releases/) &nbsp;—&nbsp; tested on Ubuntu 18.04 and Windows 10
+- [Blender 2.80.75](https://www.blender.org/download/releases/) or above &nbsp;—&nbsp; tested on Ubuntu 18.04 and Windows 10
 - [Visual Studio Code](https://code.visualstudio.com/Download)
 - python-pip
 - python-virtualenv

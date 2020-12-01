@@ -1,7 +1,7 @@
 ## Install SfM Flow
 
-- Install Blender version 2.80.75+, [download](https://www.blender.org/download/releases/).
-- Install ExifTool version 10+, [download](https://exiftool.org/).
+- Install Blender version 2.80.75 or above, [download](https://www.blender.org/download/releases/).
+- Install ExifTool version 10 or above, [download](https://exiftool.org/).
    > NOTE: On Windows extract the executable _exiftool(-k).exe_ and rename it to _exiftool.exe_
 - Download the last release of the add-on from [here](https://github.com/davidemarelli/sfm_flow/releases)
 - Start blender and navigate to `Edit -> Preferences -> Add-ons`; click on `Install...` and select the add-on's zip.

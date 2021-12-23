@@ -1,8 +1,8 @@
-The following guide shows how to set up a development environment for [Visual Studio Code](https://code.visualstudio.com/).
+The following guide describes how to set up a development environment for SfM Flow using [Visual Studio Code](https://code.visualstudio.com/).
 
 ## Requirements
 
-- [Blender 2.80.75](https://www.blender.org/download/releases/) or above &nbsp;—&nbsp; tested on Ubuntu 18.04 and Windows 10
+- [Blender 2.80.75](https://www.blender.org/download/releases/) or later ([Blender 2.93 LTS](https://www.blender.org/download/lts/2-93/) recommended) &nbsp;—&nbsp; tested on Ubuntu 18.04 and Windows 10
 - [Visual Studio Code](https://code.visualstudio.com/Download)
 - python-pip
 - python-virtualenv
@@ -35,7 +35,7 @@ Please note that some configurations are machine-dependent. For example, some pa
         ```powershell
         git clone https://github.com/davidemarelli/sfm_flow.git
         cd sfm_flow
-        virtualenv -p <path to blender>\<blender version>\python\bin\python.exe .\.venv
+        virtualenv -p "<path to blender>\<blender version>\python\bin\python.exe" .\.venv
         .venv\Scripts\activate
         pip install -r requirements.txt
         ```
